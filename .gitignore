@@ -1,0 +1,5 @@
+node_modules/
+.superpowers/
+.visualizer/
+*.log
+!skills/**/feedback.log
